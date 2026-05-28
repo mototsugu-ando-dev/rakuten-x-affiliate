@@ -1,0 +1,12 @@
+# 秘密情報（絶対にコミットしない）
+.env
+
+# 出力ファイル（必要に応じてコメントアウト）
+output/*.csv
+
+# OS生成ファイル
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
